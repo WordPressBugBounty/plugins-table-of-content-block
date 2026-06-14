@@ -1,6 +1,6 @@
 {
   "$schema": "https://schemas.wp.org/trunk/block.json",
-  "apiVersion": 2,
+  "apiVersion": 3,
   "name": "table-of-content-block/table-of-content",
   "version": "1.0.8",
   "title": "Table of Contents",

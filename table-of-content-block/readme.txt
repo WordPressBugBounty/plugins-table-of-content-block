@@ -3,7 +3,7 @@ Contributors:	bplugins, abuhayat, muradwahid
 Donate link:		https://www.buymeacoffee.com/abuhayat
 Tags: block, sitemap, table of content block, table of contents, Best Table of Contents
 Tested up to:		6.9
-Stable tag:			1.0.8
+Stable tag:			1.0.9
 License:			GPLv3 or later
 License URI:		http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -134,6 +134,12 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Changelog ==
+
+= 1.0.9 - 14 June 26 =
+* Fix iframe issues in latest wp version.
+* Change Block Icon Color.
+* Fix jump issue in smooth scroll.
+* Fix anchor link issue.
 
 = 1.0.8 - 29 April 26 =
 * Added Nested heading option.
