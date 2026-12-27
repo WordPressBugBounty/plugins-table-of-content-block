@@ -1,0 +1,257 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=utf-8\n"
+"X-Generator: babel-plugin-makepot\n"
+
+#: ../bpl-tools/Advanced/index.js:41
+msgid "Background"
+msgstr ""
+
+#: ../bpl-tools/Advanced/index.js:44
+msgid "Background Type"
+msgstr ""
+
+#: ../bpl-tools/Advanced/index.js:50
+msgid "Hover Transition"
+msgstr ""
+
+#: ../bpl-tools/Advanced/index.js:52
+msgid "Hover Background Type"
+msgstr ""
+
+#: ../bpl-tools/Advanced/index.js:68
+msgid "Leave blank if you don't want to use/apply this option."
+msgstr ""
+
+#: src/Components/Backend/Panel/SelectTokenField/SelectTokenField.js:33
+msgid "Select an option"
+msgstr ""
+
+#: src/Components/Backend/Settings/General/DefaultSettings.js:10
+msgid "Settings"
+msgstr ""
+
+#: src/Components/Backend/Settings/General/DefaultSettings.js:11
+msgid "Minimize Box"
+msgstr ""
+
+#: src/Components/Backend/Settings/General/DefaultSettings.js:17
+msgid "Expand Icon"
+msgstr ""
+
+#: src/Components/Backend/Settings/General/DefaultSettings.js:29
+msgid "Collapse Icon"
+msgstr ""
+
+#: src/Components/Backend/Settings/General/TableContentSettings.js:14
+msgid "Table of Contents"
+msgstr ""
+
+#: src/Components/Backend/Settings/General/TableContentSettings.js:15
+msgid "Title"
+msgstr ""
+
+#: src/Components/Backend/Settings/General/TableContentSettings.js:18
+msgid "Title Tag"
+msgstr ""
+
+#: src/Components/Backend/Settings/General/TableContentSettings.js:22
+msgid "Anchors By Tags"
+msgstr ""
+
+#: src/Components/Backend/Settings/General/TableContentSettings.js:26
+msgid "Headings are displayed in a hierarchical structure."
+msgstr ""
+
+#: src/Components/Backend/Settings/General/TableContentSettings.js:26
+msgid "Enable Nesting"
+msgstr ""
+
+#: src/Components/Backend/Settings/General/TableContentSettings.js:27
+msgid ""
+"While a visitor scrolls, the link of the section on the screen gets the "
+"hover color."
+msgstr ""
+
+#: src/Components/Backend/Settings/General/TableContentSettings.js:27
+msgid "Highlight Current Section"
+msgstr ""
+
+#: src/Components/Backend/Settings/General/TableContentSettings.js:30
+msgid "Theme"
+msgstr ""
+
+#: src/Components/Backend/Settings/General/TableContentSettings.js:37
+msgid "Markup view"
+msgstr ""
+
+#: src/Components/Backend/Settings/General/TableContentSettings.js:42
+msgid "Icon"
+msgstr ""
+
+#: src/Components/Backend/Settings/Settings.js:31
+msgid "Remove them"
+msgstr ""
+
+#: src/Components/Backend/Settings/Settings.js:32
+msgid ""
+"Transform and Mask are no longer settings of this block. The ones saved "
+"with it are still used until you remove them."
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/DefaultHeaderStyle.js:110
+msgid "Max Height"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/DefaultHeaderStyle.js:124
+#: src/Components/Backend/Settings/Style/SlideSettings.js:113
+#: src/Components/Backend/Settings/Style/TimelineSettings.js:97
+msgid "Normal"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/DefaultHeaderStyle.js:124
+#: src/Components/Backend/Settings/Style/SlideSettings.js:114
+#: src/Components/Backend/Settings/Style/TimelineSettings.js:98
+msgid "Hover"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/DefaultHeaderStyle.js:15
+msgid "Header"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/DefaultHeaderStyle.js:166
+#: src/Components/Backend/Settings/Style/SlideSettings.js:165
+#: src/Components/Backend/Settings/Style/TimelineSettings.js:131
+msgid "Text Color"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/DefaultHeaderStyle.js:17
+msgid "Background Color"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/DefaultHeaderStyle.js:181
+msgid "Underline"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/DefaultHeaderStyle.js:202
+msgid "Marker"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/DefaultHeaderStyle.js:205
+msgid "Color"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/DefaultHeaderStyle.js:222
+#: src/Components/Backend/Settings/Style/TimelineSettings.js:160
+msgid "Size"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/DefaultHeaderStyle.js:45
+msgid "Icon Color"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/DefaultHeaderStyle.js:59
+msgid "Separator Width"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/DefaultHeaderStyle.js:71
+msgid "Separator Color"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/DefaultHeaderStyle.js:87
+#: src/Components/Backend/Settings/Style/TimelineSettings.js:73
+msgid "List Item"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/DefaultHeaderStyle.js:91
+msgid "Padding"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/SlideSettings.js:15
+msgid "Slide"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/SlideSettings.js:18
+#: src/Components/Backend/Settings/Style/TimelineSettings.js:18
+msgid "Title Color"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/SlideSettings.js:182
+msgid "Bar Color"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/SlideSettings.js:42
+#: src/Components/Backend/Settings/Style/TimelineSettings.js:39
+msgid "Space Top"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/SlideSettings.js:58
+#: src/Components/Backend/Settings/Style/TimelineSettings.js:54
+msgid "Space Bottom"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/SlideSettings.js:83
+#: src/Components/Backend/Settings/Style/TimelineSettings.js:78
+msgid "List Space Bottom"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/SlideSettings.js:97
+msgid "List Font Size"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/Style.js:21
+msgid "Container"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/Style.js:24
+msgid "Width"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/TimelineSettings.js:15
+#: src/utils/options.js:4
+msgid "Timeline"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/TimelineSettings.js:157
+msgid "Dots"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/TimelineSettings.js:16
+msgid "Heading"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/TimelineSettings.js:172
+msgid "Box Shadow"
+msgstr ""
+
+#: src/Components/Backend/Settings/Style/TimelineSettings.js:190
+msgid "Tree Color"
+msgstr ""
+
+#: src/utils/options.js:20
+msgid "Numbers"
+msgstr ""
+
+#: src/utils/options.js:21
+msgid "Bullets"
+msgstr ""
+
+#: src/utils/options.js:3
+msgid "Default"
+msgstr ""
+
+#: src/utils/options.js:35
+msgid "General"
+msgstr ""
+
+#: src/utils/options.js:36
+msgid "Style"
+msgstr ""
+
+#: src/utils/options.js:37
+msgid "Advanced"
+msgstr ""
+
+#: src/utils/options.js:5
+msgid "List"
+msgstr ""
